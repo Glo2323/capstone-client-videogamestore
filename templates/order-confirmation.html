@@ -1,0 +1,39 @@
+<!-- Empty sidebar keeps the same two-column layout as the cart page -->
+<div class="filter-box">
+  &nbsp;
+</div>
+<div id="content" class="content-form">
+  <div class="cart-header">
+    <h1>Order Confirmation</h1>
+  </div>
+
+  <div class="order-confirmation">
+    <h3>Thank you for your order!</h3>
+
+    <!-- Order details returned from POST /orders -->
+    <p><strong>Order #:</strong> {{orderId}}</p>
+    <p><strong>Order date:</strong> {{date}}</p>
+    <p>
+      <strong>Shipping to:</strong><br>
+      {{address}}<br>
+      {{city}}, {{state}} {{zip}}
+    </p>
+
+    <!-- One row per OrderLineItem from the backend order response -->
+    <h4>Items</h4>
+    {{#lineItems}}
+    <div class="order-line-item">
+      <span>{{name}} &times; {{quantity}}</span>
+      <span>${{lineTotal}}</span>
+    </div>
+    {{/lineItems}}
+
+    <!-- Cart total captured before checkout cleared the cart -->
+    <div class="order-total">
+      <strong>Total: ${{total}}</strong>
+    </div>
+
+    <!-- Returns to the product home page -->
+    <button class="btn btn-primary" onclick="loadHome()">Continue Shopping</button>
+  </div>
+</div>

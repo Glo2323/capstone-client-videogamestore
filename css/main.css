@@ -126,6 +126,45 @@ main > .content-form .cart-item
     color: maroon;
 }
 
+/* Total + Checkout row at the bottom of the cart */
+.cart-summary
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: solid 1px #ccc;
+}
+
+/* Shown when the cart has no items */
+.cart-empty
+{
+    margin-top: 20px;
+}
+
+/* Container for the order confirmation page */
+.order-confirmation
+{
+    margin-top: 15px;
+}
+
+.order-line-item,
+.order-total
+{
+    display: flex;
+    justify-content: space-between;
+    max-width: 600px;
+    padding: 8px 0;
+    border-bottom: solid 1px #ccc;
+}
+
+.order-total
+{
+    font-size: 1.2em;
+}
+
 .product
 {
     display: flex;
